@@ -1,0 +1,56 @@
+{
+  "q4_reg": {
+    "Kigali": {
+      "Random Forest": {
+        "MSE": 8.0328,
+        "R2": 0.8694
+      },
+      "Linear Regression": {
+        "MSE": 9.5474,
+        "R2": 0.8447
+      },
+      "KNN + LASSO (A6)": {
+        "MSE": 13.532,
+        "R2": 0.7788
+      }
+    },
+    "Nairobi": {
+      "Random Forest": {
+        "MSE": 3.7627,
+        "R2": 0.9198
+      },
+      "Linear Regression": {
+        "MSE": 4.2991,
+        "R2": 0.9077
+      },
+      "KNN + LASSO (A6)": {
+        "MSE": 6.575,
+        "R2": 0.8582
+      }
+    },
+    "Kampala": {
+      "Random Forest": {
+        "MSE": 8.0237,
+        "R2": 0.8526
+      },
+      "Linear Regression": {
+        "MSE": 9.5534,
+        "R2": 0.8235
+      },
+      "KNN + LASSO (A6)": {
+        "MSE": 13.4915,
+        "R2": 0.7521
+      }
+    }
+  },
+  "q4_best_leaf": {
+    "Kigali": null,
+    "Nairobi": null,
+    "Kampala": null
+  },
+  "q4_best_n": {
+    "Kigali": 300,
+    "Nairobi": 150,
+    "Kampala": 300
+  }
+}
