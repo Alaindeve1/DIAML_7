@@ -1,0 +1,25 @@
+{
+  "q3_clf": {
+    "Random Forest": {
+      "Accuracy": 0.7332,
+      "ROC-AUC": 0.8126,
+      "F1 Score": 0.6785
+    },
+    "Logistic Regression": {
+      "Accuracy": 0.7324,
+      "ROC-AUC": 0.8101,
+      "F1 Score": 0.6729
+    },
+    "Pruned Decision Tree": {
+      "Accuracy": 0.7283,
+      "ROC-AUC": 0.7977,
+      "F1 Score": 0.6694
+    },
+    "KNN (k=20, Manhattan)": {
+      "Accuracy": 0.7247,
+      "ROC-AUC": 0.8097,
+      "F1 Score": 0.6536
+    }
+  },
+  "q3_best_n": 300
+}
